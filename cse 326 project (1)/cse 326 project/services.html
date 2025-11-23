@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doggy Paradise - Services</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        header {
+            background-color: grey;
+            color: #fff;
+            text-align: center;
+            padding: 2em 0;
+        }
+
+        nav {
+            background-color: #333;
+            text-align: center;
+            padding: 1em 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 1em;
+            padding: 0.5em 1em;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #4CAF50;
+        }
+
+        section {
+            padding: 2em;
+        }
+
+        h2 {
+            color: black;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        .highlight {
+            background-color: #fff;
+            padding: 1em;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2em;
+        }
+
+        .services-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 2em;
+        }
+
+        .service {
+            flex: 0 0 30%;
+            margin: 1em;
+            padding: 1em;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 1em 0;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .fadeIn {
+            animation: fadeIn 1s ease-out;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav {
+                display: flex;
+                flex-direction: column;
+            }
+
+            nav a {
+                margin: 0.5em 0;
+            }
+
+            .services-container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .service {
+                flex: 0 0 80%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Doggy Paradise</h1>
+        <p>Your Pet's Happy Place</p>
+    </header>
+
+    <nav>
+        <a href="home.html" class="fadeIn">Home</a>
+        <a href="services.html" class="fadeIn">Services</a>
+        <a href="conatct.html" class="fadeIn">Contact</a>
+    </nav>
+
+    <section>
+        <div class="highlight fadeIn">
+            <h2>Our Services</h2>
+            <p>Explore the services we offer to make your dog's stay at Doggy Paradise truly enjoyable:</p>
+        </div>
+
+        <div class="services-container">
+            <div class="service fadeIn">
+                <img src="https://cdn.pixabay.com/photo/2016/10/19/12/50/happy-1752901_1280.jpg" alt="Doggy Day Care">
+                <h3>Doggy Day Care</h3>
+                <p>Our day care services provide a playful and social environment for your dog while you're away.</p>
+            </div>
+
+            <div class="service fadeIn">
+                <img src="https://cdn.pixabay.com/photo/2016/11/21/16/43/bulldog-1846380_1280.jpg" alt="Overnight Stays">
+                <h3>Overnight Stays</h3>
+                <p>Ensure your dog has a comfortable and secure overnight stay with our dedicated staff.</p>
+            </div>
+
+            <div class="service fadeIn">
+                <img src="https://cdn.pixabay.com/photo/2021/12/26/12/11/dog-6895017_1280.jpg" alt="Grooming Services">
+                <h3>Grooming Services</h3>
+                <p>Pamper your dog with our grooming services, keeping them clean, happy, and looking their best.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Doggy Paradise. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
